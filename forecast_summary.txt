@@ -1,0 +1,9 @@
+--- สรุปผลการพยากรณ์ (ค่าเฉลี่ย) ---
+Sorasich (People's Party)    35.334267
+Prachachat (Pheu Thai)       32.705193
+Adisak (Bhumjaithai)         31.960540
+
+--- โอกาสชนะการเลือกตั้ง (%) ---
+Sorasich (People's Party)    80.31
+Prachachat (Pheu Thai)       10.28
+Adisak (Bhumjaithai)          9.41
